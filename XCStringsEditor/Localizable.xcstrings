@@ -2,7 +2,7 @@
   "sourceLanguage" : "en",
   "strings" : {
     "%lld Item(s)" : {
-      "extractionState" : "stale",
+      "extractionState" : "manual",
       "localizations" : {
         "ko" : {
           "variations" : {
@@ -14,6 +14,12 @@
                 }
               }
             }
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Pozycja(e)"
           }
         },
         "ru" : {
@@ -49,7 +55,7 @@
       }
     },
     "%lld photos" : {
-      "extractionState" : "stale",
+      "extractionState" : "manual",
       "localizations" : {
         "ko" : {
           "variations" : {
@@ -86,288 +92,930 @@
               }
             }
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld zdjęć"
+          }
         }
       }
     },
     "About XCStringsEditor" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Informacje o XCStringsEditor"
+          }
+        }
+      }
     },
     "All" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wszystko"
+          }
+        }
+      }
     },
     "All Item(s)" : {
       "localizations" : {
         "ko" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "All Item(s)"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wszystkie przedmioty"
           }
         }
       }
     },
     "All Items" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wszystkie przedmioty"
+          }
+        }
+      }
     },
     "API Key must be set in settings to use this function." : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klucz API musi być ustawiony w ustawieniach, aby korzystać z tej funkcji."
+          }
+        }
+      }
     },
     "Apple TV" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple TV"
+          }
+        }
+      }
     },
     "Apple Vision" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Vision"
+          }
+        }
+      }
     },
     "Apple Watch" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apple Watch"
+          }
+        }
+      }
     },
     "Arabic" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arabski"
+          }
+        }
+      }
     },
     "Auto Translate" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatyczne tłumaczenie"
+          }
+        }
+      }
     },
     "Baidu API Key" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klucz API Baidu"
+          }
+        }
+      }
     },
     "Baidu App ID" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Baidu App ID"
+          }
+        }
+      }
     },
     "Cancel" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anuluj"
+          }
+        }
+      }
     },
     "Catalan" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kataloński"
+          }
+        }
+      }
     },
     "Check Translation" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sprawdź tłumaczenie"
+          }
+        }
+      }
     },
     "Chinese (Hong Kong)" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiński (Hongkong)"
+          }
+        }
+      }
     },
     "Chinese(Simplified)" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiński (uproszczony)"
+          }
+        }
+      }
     },
     "Chinese(Traditional)" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chiński (tradycyjny)"
+          }
+        }
+      }
     },
     "Clear Menu" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyczyść menu"
+          }
+        }
+      }
     },
     "Clear Needs Work for All Languages" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyczyszczenie potrzebuje działać dla wszystkich języków"
+          }
+        }
+      }
     },
     "Clear Translation" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jasne tłumaczenie"
+          }
+        }
+      }
     },
     "Comment" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Komentarz"
+          }
+        }
+      }
     },
     "Confirm Close" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Potwierdź zamknięcie"
+          }
+        }
+      }
     },
     "Copy from Source Text" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiowanie z tekstu źródłowego"
+          }
+        }
+      }
     },
     "Copy Source and Translation Text" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiowanie tekstu źródłowego i tłumaczenia"
+          }
+        }
+      }
     },
     "Copy Source Text" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopiuj tekst źródłowy"
+          }
+        }
+      }
     },
     "Copy Translation" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopia tłumaczenia"
+          }
+        }
+      }
     },
     "Croatian" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chorwacki"
+          }
+        }
+      }
     },
     "Czech" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Czechy"
+          }
+        }
+      }
     },
     "Danish" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duński"
+          }
+        }
+      }
     },
     "DeepL API Key" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DeepL Klucz API"
+          }
+        }
+      }
     },
     "Default Localization (%@)" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Domyślna lokalizacja (%@)"
+          }
+        }
+      }
     },
     "Different" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Różne"
+          }
+        }
+      }
     },
     "Discard and Open" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odrzuć i otwórz"
+          }
+        }
+      }
     },
     "Discard Changes" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odrzuć zmiany"
+          }
+        }
+      }
     },
     "DON'T TRANSLATE" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NIE TŁUMACZ"
+          }
+        }
+      }
     },
     "Dutch" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Holenderski"
+          }
+        }
+      }
     },
     "English" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angielski"
+          }
+        }
+      }
     },
     "English (Australia)" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angielski (Australia)"
+          }
+        }
+      }
     },
     "English (India)" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angielski (Indie)"
+          }
+        }
+      }
     },
     "English (United Kingdom)" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angielski (Wielka Brytania)"
+          }
+        }
+      }
     },
     "English (US)" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angielski (USA)"
+          }
+        }
+      }
     },
     "Exact" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dokładny"
+          }
+        }
+      }
     },
     "Few" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kilka"
+          }
+        }
+      }
     },
     "Filter" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filtr"
+          }
+        }
+      }
     },
     "Finnish" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiński"
+          }
+        }
+      }
     },
     "French" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Francuski"
+          }
+        }
+      }
     },
     "French (Canada)" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Francuski (Kanada)"
+          }
+        }
+      }
     },
     "German" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niemiecki"
+          }
+        }
+      }
     },
     "Google Translate API Key" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klucz API Tłumacza Google"
+          }
+        }
+      }
     },
     "Greek" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grecki"
+          }
+        }
+      }
     },
     "Hebrew" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hebrajski"
+          }
+        }
+      }
     },
     "Hide \"Don't Translate\" Items" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ukryj elementy \"Nie tłumacz\""
+          }
+        }
+      }
     },
     "Hide Stale Items" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ukryj nieaktualne elementy"
+          }
+        }
+      }
     },
     "Hide Translate Later Items" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ukryj elementy do przetłumaczonia później"
+          }
+        }
+      }
     },
     "Hindi" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hindi"
+          }
+        }
+      }
     },
     "Hungarian" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Węgierski"
+          }
+        }
+      }
     },
     "Indonesian" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indonezyjski"
+          }
+        }
+      }
     },
     "iPad" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPad"
+          }
+        }
+      }
     },
     "iPhone" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPhone"
+          }
+        }
+      }
     },
     "iPod" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iPod"
+          }
+        }
+      }
     },
     "Italian" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Włoski"
+          }
+        }
+      }
     },
     "Japanese" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Japoński"
+          }
+        }
+      }
     },
     "Key" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klucz"
+          }
+        }
+      }
     },
     "Korean" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koreański"
+          }
+        }
+      }
     },
     "Language" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Język"
+          }
+        }
+      }
     },
     "LATER" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PÓŹNIEJ"
+          }
+        }
+      }
     },
     "LLM API Key" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Klucz API LLM"
+          }
+        }
+      }
     },
     "LLM Model" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Model LLM"
+          }
+        }
+      }
     },
     "LLM URL" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "URL LLM"
+          }
+        }
+      }
     },
     "Mac" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac"
+          }
+        }
+      }
     },
     "Malay" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Malajski"
+          }
+        }
+      }
     },
     "Many" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiele"
+          }
+        }
+      }
     },
     "Mark as \"Don't Translate\"" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oznacz jako \"Nie tłumacz\""
+          }
+        }
+      }
     },
     "Mark as Reviewed" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oznacz jako sprawdzone"
+          }
+        }
+      }
     },
     "Mark for Needs Work" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oznacz jako potrzebna praca"
+          }
+        }
+      }
     },
     "Mark for Needs Work for All Languages" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oznacz jako potrzebna praca dla wszystkich języków"
+          }
+        }
+      }
     },
     "Mark for Review" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oznacz do recenzji"
+          }
+        }
+      }
     },
     "Mark for Translate Later" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oznacz do przetłumaczenia później"
+          }
+        }
+      }
     },
     "Mark for Translation" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oznacz do tłumaczenia"
+          }
+        }
+      }
     },
     "Missing" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brakujący"
+          }
+        }
+      }
     },
     "Modified" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zmodyfikowany"
+          }
+        }
+      }
     },
     "Needs Review" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Potrzebuje sprawdzenia"
+          }
+        }
+      }
     },
     "NEEDS REVIEW" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "POTRZEBUJE SPRAWDZENIA"
+          }
+        }
+      }
     },
     "Needs Work" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wymaga pracy"
+          }
+        }
+      }
     },
     "NEEDS WORK" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "POTRZEBUJE PRACY"
+          }
+        }
+      }
     },
     "New" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nowe"
+          }
+        }
+      }
     },
     "NEW" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "NOWE"
+          }
+        }
+      }
     },
     "Norwegian Bokmål" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Norweski Bokmål"
+          }
+        }
+      }
     },
     "OK" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
     },
     "One" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jeden"
+          }
+        }
+      }
     },
     "Open" : {
       "localizations" : {
@@ -382,140 +1030,440 @@
               },
               "other" : {
                 "stringUnit" : {
-                  "state" : "new",
+                  "state" : "translated",
                   "value" : "Open"
                 }
               }
             }
           }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otwórz"
+          }
         }
       }
     },
     "Open Recent" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ostatnio otwierane"
+          }
+        }
+      }
     },
     "Other" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inne"
+          }
+        }
+      }
     },
     "Polish" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Polski"
+          }
+        }
+      }
     },
     "Portugese (Brazil)" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "portugalski (Brazylia)"
+          }
+        }
+      }
     },
     "Portugese (Portugal)" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Portugalski (Portugalia)"
+          }
+        }
+      }
     },
     "Reverse" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odwrócony"
+          }
+        }
+      }
     },
     "Reverse Translate" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tłumaczenie odwrotne"
+          }
+        }
+      }
     },
     "Reverse Translation" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tłumaczenie odwrotne"
+          }
+        }
+      }
     },
     "Romanian" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rumuński"
+          }
+        }
+      }
     },
     "Russian" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rosyjski"
+          }
+        }
+      }
     },
     "Save" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapisz"
+          }
+        }
+      }
     },
     "Save and Open" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zapisz i otwórz"
+          }
+        }
+      }
     },
     "Show \"Don't Translate\" Items" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokaż elementy \"Nie tłumacz\""
+          }
+        }
+      }
     },
     "Show Stale Items" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokaż nieaktualne elementy"
+          }
+        }
+      }
     },
     "Show Translate Later Items" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pokaż elementy do przetłumaczenia później"
+          }
+        }
+      }
     },
     "Similiar" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podobny"
+          }
+        }
+      }
     },
     "Slovak" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Słowacki"
+          }
+        }
+      }
     },
     "Source = Translation" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Źródło = Tłumaczenie"
+          }
+        }
+      }
     },
     "Spanish" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiszpański"
+          }
+        }
+      }
     },
     "Spanish (Latin America)" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiszpański (Ameryka Łacińska)"
+          }
+        }
+      }
     },
     "STALE" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ZASTAŁY"
+          }
+        }
+      }
     },
     "State" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stan"
+          }
+        }
+      }
     },
     "Swedish" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szwedzki"
+          }
+        }
+      }
     },
     "Thai" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tajski"
+          }
+        }
+      }
     },
     "There are unsaved translations. Do you want to discard the changes?" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Istnieją niezapisane tłumaczenia. Czy chcesz odrzucić zmiany?"
+          }
+        }
+      }
     },
     "Translate" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tłumaczenie"
+          }
+        }
+      }
     },
     "Translate Later" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przetłumacz później"
+          }
+        }
+      }
     },
     "Translate Service" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usługa tłumaczenia"
+          }
+        }
+      }
     },
     "Translated" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Przetłumaczone"
+          }
+        }
+      }
     },
     "Translation" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tłumaczenie"
+          }
+        }
+      }
     },
     "Turkish" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turecki"
+          }
+        }
+      }
     },
     "Two" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dwa"
+          }
+        }
+      }
     },
     "Ukrainian" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ukraiński"
+          }
+        }
+      }
     },
     "Unmark Needs Work" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usuń zaznaczenie opcji wymaga pracy"
+          }
+        }
+      }
     },
     "Unmark Translate Later" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Usuń zaznaczenie opcji Przetłumacz później"
+          }
+        }
+      }
     },
     "Unsaved Changes Detected" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wykryto niezapisane zmiany"
+          }
+        }
+      }
     },
     "Untranslated" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bez tłumaczenia"
+          }
+        }
+      }
     },
     "Vietnamese" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wietnamski"
+          }
+        }
+      }
     },
     "Welcome" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Witamy"
+          }
+        }
+      }
     },
     "XCStringsEditor" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "XCStringsEditor"
+          }
+        }
+      }
     },
     "You have unsaved changes. Do you want to save your changes before opening a new file?" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masz niezapisane zmiany. Czy chcesz zapisać zmiany przed otwarciem nowego pliku?"
+          }
+        }
+      }
     },
     "Zero" : {
-
+      "localizations" : {
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zero"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

@@ -278,6 +278,7 @@
 				Base,
 				ko,
 				ru,
+				pl,
 			);
 			mainGroup = 19ABC3BA2B5BA17C009568D2;
 			productRefGroup = 19ABC3C42B5BA17C009568D2 /* Products */;
